@@ -21,3 +21,9 @@
 8. 公開/非公開を問わず、秘密鍵・APIキー・個人情報・求職者情報・機密ログを指示、コミット、PRに書き込まない。
 9. エラー時は無限に再試行せず、事実と停止理由を報告する。
 10. CodexからChatGPTへ自動通知は行われない。ユーザーがChatGPTへ「結果を確認して」と伝える。
+
+## Mandatory storage priority (all AI agents)
+- Use authorized GitHub writes and storage as the authoritative record whenever suitable; prioritize GitHub over persistent local copies. Never upload secrets, personal data, restricted material, or unauthorized content.
+- On the user's Windows device, D: is only for necessary local execution, temporary work, or material that cannot be stored on GitHub. Use the approved D: workspace and avoid duplicate persistent copies.
+- New agent-controlled writes to the user's C: drive, including fallback, recovery, caches and checkpoints, are prohibited. Stop the affected operation if compliance is impossible; do not assume exceptions. Separate explicit user authorization is required for any exception. Cloud workspace storage is not the user's C: drive.
+- Propagate this rule to ChatGPT, Work, Codex Local/Cloud, goals, automation and delegated instructions. Check resolved destinations and storage priority before writing; report verification and limitations. Preserve existing approval, privacy, security, branch and deployment restrictions.
